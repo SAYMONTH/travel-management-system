@@ -20,5 +20,12 @@ export async function POST(req: Request) {
   if (usuario.contrasena !== contrasena)
     return NextResponse.json({ error: "Contraseña incorrecta." }, { status: 401 });
 
-  return NextResponse.json({ mensaje: "Login correcto", usuario }, { status: 200 });
+  const usuarioSeguro = {
+    _id: usuario._id,
+    nombre: usuario.nombre,
+    correo: usuario.correo,
+    rol: usuario.rol,
+  };
+
+  return NextResponse.json({ mensaje: "Login correcto", usuario: usuarioSeguro }, { status: 200 });
 }

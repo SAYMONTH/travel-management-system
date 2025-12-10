@@ -1,6 +1,19 @@
 {
-  "/auth/login/page": "app/auth/login/page.js",
-  "/auth/register/page": "app/auth/register/page.js",
-  "/api/auth/login/route": "app/api/auth/login/route.js",
-  "/page": "app/page.js"
+  "/api/destinos/route": "app/api/destinos/route.js",
+  "/api/categorias/route": "app/api/categorias/route.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/api/favoritos/route": "app/api/favoritos/route.js",
+  "/destinos/[id]/page": "app/destinos/[id]/page.js",
+  "/itinerarios/page": "app/itinerarios/page.js",
+  "/admin/categorias/page": "app/admin/categorias/page.js",
+  "/api/comentarios/route": "app/api/comentarios/route.js",
+  "/api/destinos/[id]/route": "app/api/destinos/[id]/route.js",
+  "/admin/reportes/page": "app/admin/reportes/page.js",
+  "/api/estadisticas/route": "app/api/estadisticas/route.js",
+  "/api/users/route": "app/api/users/route.js",
+  "/admin/usuarios/page": "app/admin/usuarios/page.js",
+  "/api/users/[id]/route": "app/api/users/[id]/route.js",
+  "/api/itinerarios/route": "app/api/itinerarios/route.js",
+  "/favoritos/page": "app/favoritos/page.js",
+  "/auth/login/page": "app/auth/login/page.js"
 }

@@ -30,7 +30,7 @@ export default function RegisterForm() {
   };
 
   return (
-    <form className="space-y-4" onSubmit={handleSubmit}>
+    <form className="space-y-4 text-black" onSubmit={handleSubmit}>
       {mensaje && <p className="text-red-600">{mensaje}</p>}
 
       <input

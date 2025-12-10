@@ -8,7 +8,7 @@ export async function GET(
 ) {
   try {
     await connectDB();
-    const destino = await Destino.findById(params.id).populate("categoria imagenes");
+    const destino = await Destino.findById(params.id).populate("categoria");
 
     if (!destino) {
       return NextResponse.json(

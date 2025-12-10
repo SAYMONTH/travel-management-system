@@ -1,4 +1,4 @@
-// File: C:\travel-management-system\app\api\auth\login\route.ts
+// File: C:\xampp\htdocs\proyectoNoSQL\travel-management-system\app\api\auth\login\route.ts
 import * as entry from '../../../../../../app/api/auth/login/route.js'
 import type { NextRequest } from 'next/server.js'
 

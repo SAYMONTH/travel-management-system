@@ -22,6 +22,9 @@ export default function LoginForm() {
     const data = await res.json();
     if (!res.ok) return setMensaje(data.error);
 
+    // Guardar usuario en localStorage
+    localStorage.setItem("usuario", JSON.stringify(data.usuario));
+
     router.push("/dashboard");
   }
 
